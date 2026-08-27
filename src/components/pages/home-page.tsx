@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, Award, ChevronDown, Workflow } from 'lucide-react';
 import { useState } from 'react';
 import { AssistantLabel, StreamText } from '@/components/chat';
-import { Avatar, Button, Footer, InteractiveTag, PageContainer, Section } from '@/components/ui';
+import { AnimatedMetric, Avatar, Button, Footer, InteractiveTag, PageContainer, Section } from '@/components/ui';
 import { ProfileSignal } from '@/components/visuals/profile-signal';
 import { ProjectCover } from '@/components/visuals/project-cover';
 import { achievements } from '@/data/achievements';
@@ -100,9 +100,9 @@ export function HomePage() {
             <div className="marquee-track">
               {[...marqueeItems, ...marqueeItems].map((item, index) => (
                 <span key={index} className="mx-6 flex items-center gap-3 whitespace-nowrap text-[20px] font-medium tracking-[-0.03em] sm:text-[28px]">
-                  <span className="text-[var(--accent-strong)]">{item.value}</span>
+                  <AnimatedMetric value={item.value} className="text-[var(--accent-strong)]" />
                   <span className="text-[var(--muted-strong)]">{item.label}</span>
-                  <span className="text-[var(--cyan)]">✦</span>
+                  <span className="animate-pulse text-[var(--cyan)]">✦</span>
                 </span>
               ))}
             </div>
@@ -127,7 +127,43 @@ export function HomePage() {
                   </h2>
                   <p className="relative mt-5 max-w-[300px] text-base leading-7 text-[var(--muted-strong)]">A practical loop for moving from ambiguity to outcomes.</p>
                 </motion.div>
-                <div><div className="grid gap-3 sm:grid-cols-2">{philosophy.map((item, index) => <button key={item.id} type="button" onMouseEnter={() => setActive(item.id)} onFocus={() => setActive(item.id)} onClick={() => setActive(item.id)} className={`group rounded-[12px] border p-5 text-left transition hover:-translate-y-1 ${active === item.id ? 'border-[var(--accent-strong)] bg-[rgba(184,239,56,0.1)] shadow-[0_0_0_1px_rgba(184,239,56,0.2)]' : 'border-[var(--border)] bg-[rgba(255,255,255,0.03)] hover:border-[var(--border-strong)]'}`}><div className="flex items-center justify-between"><span className="data-kicker">0{index + 1}</span><ArrowRight className={`h-4 w-4 transition ${active === item.id ? 'translate-x-1 text-[var(--accent-strong)]' : 'text-[var(--muted)]'}`} /></div><h3 className="mt-8 text-[24px] tracking-[-0.05em]">{item.title}</h3><p className="mt-2 text-sm leading-6 text-[var(--muted-strong)]">{item.short}</p></button>)}</div><motion.div key={activePrinciple.id} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="mt-4 rounded-[12px] bg-[var(--ink-panel)] p-6 text-white sm:p-8"><div className="data-kicker text-[rgba(190,211,243,0.68)]">Active principle / {activePrinciple.title}</div><div className="mt-4 max-w-[700px] text-[26px] leading-tight tracking-[-0.05em] sm:text-[36px]">{activePrinciple.long}</div></motion.div></div>
+                <div>
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {philosophy.map((item, index) => (
+                      <motion.div
+                        key={item.id}
+                        initial={{ opacity: 0, y: 14 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true, amount: 0.4 }}
+                        transition={{ duration: 0.4, delay: index * 0.08 }}
+                      >
+                        <button
+                          type="button"
+                          onMouseEnter={() => setActive(item.id)}
+                          onFocus={() => setActive(item.id)}
+                          onClick={() => setActive(item.id)}
+                          className={`group w-full rounded-[12px] border p-5 text-left transition hover:-translate-y-1 ${active === item.id ? 'border-[var(--accent-strong)] bg-[rgba(184,239,56,0.1)] shadow-[0_0_0_1px_rgba(184,239,56,0.2)]' : 'border-[var(--border)] bg-[rgba(255,255,255,0.03)] hover:border-[var(--border-strong)]'}`}
+                        >
+                          <div className="flex items-center justify-between">
+                            <span className="data-kicker">0{index + 1}</span>
+                            <ArrowRight className={`h-4 w-4 transition ${active === item.id ? 'translate-x-1 text-[var(--accent-strong)]' : 'text-[var(--muted)]'}`} />
+                          </div>
+                          <h3 className="mt-8 text-[24px] tracking-[-0.05em]">{item.title}</h3>
+                          <p className="mt-2 text-sm leading-6 text-[var(--muted-strong)]">{item.short}</p>
+                        </button>
+                      </motion.div>
+                    ))}
+                  </div>
+                  <motion.div
+                    key={activePrinciple.id}
+                    initial={{ opacity: 0, y: 8 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    className="mt-4 rounded-[12px] bg-[var(--ink-panel)] p-6 text-white sm:p-8"
+                  >
+                    <div className="data-kicker text-[rgba(190,211,243,0.68)]">Active principle / {activePrinciple.title}</div>
+                    <div className="mt-4 max-w-[700px] text-[26px] leading-tight tracking-[-0.05em] sm:text-[36px]">{activePrinciple.long}</div>
+                  </motion.div>
+                </div>
               </div>
               <div className="mt-8 flex flex-wrap items-center gap-2.5 border-t border-[var(--border)] pt-6">
                 {flowStages.map((stage, index) => (
@@ -137,13 +173,20 @@ export function HomePage() {
                       onMouseEnter={() => setActive(stage.id)}
                       onFocus={() => setActive(stage.id)}
                       onClick={() => setActive(stage.id)}
-                      className={`data-kicker rounded-full border px-3 py-1.5 transition ${
+                      className={`data-kicker relative overflow-hidden rounded-full border px-3 py-1.5 transition ${
                         active === stage.id
-                          ? 'border-[var(--accent-strong)] bg-[rgba(184,239,56,0.1)] text-[var(--accent-strong)]'
+                          ? 'border-[var(--accent-strong)] text-[var(--accent-strong)]'
                           : 'border-[var(--border)] text-[var(--muted)] hover:border-[var(--border-strong)] hover:text-[var(--muted-strong)]'
                       }`}
                     >
-                      {stage.label}
+                      {active === stage.id && (
+                        <motion.span
+                          layoutId="flow-highlight"
+                          className="absolute inset-0 bg-[rgba(184,239,56,0.12)]"
+                          transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                        />
+                      )}
+                      <span className="relative">{stage.label}</span>
                     </button>
                     {index < flowStages.length - 1 && <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[var(--muted)]" />}
                   </div>
