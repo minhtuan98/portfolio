@@ -1,0 +1,113 @@
+Michael (Tuan) Tran Minh
+Product Manager
+Ho Chi Minh City, Vietnam
+
+Email: minhtuantdtu@gmail.com
+LinkedIn: https://www.linkedin.com/in/tuantran0407
+
+SUMMARY
+Product Manager with 6+ years in end-to-end software delivery — 3 years as PM driving
+roadmap and GTM strategy, and 3 years as Sr. Product Owner cum Business Analyst.
+Strong in Agile delivery, stakeholder management, and shipping business value.
+
+WORK EXPERIENCE
+
+Product Manager — Rikkeisoft
+Mar 2023 – Apr 2026
+Product: An end-to-end risk management and compliance platform helping organizations
+detect, investigate, and resolve incidents.
+Domain: Risk Management & Compliance
+
+Responsibilities:
+- Define product vision, strategy, and roadmap aligned with business goals and market needs.
+- Conduct customer research, user interviews, and competitive analysis to identify and
+  validate problems worth solving, translating insights into prioritized product initiatives.
+- Partner with Engineering, Design, and GTM teams to drive end-to-end product discovery,
+  delivery, and launch.
+- Define and track product KPIs (adoption, retention, NPS, business impact) to measure
+  success and inform iterations.
+- Own go-to-market strategy — positioning, pricing input, launch plan, and enablement
+  for sales & customer success.
+- Engage executive stakeholders and customers to communicate product vision, gather
+  feedback, and balance short-term delivery with long-term product health.
+
+Achievements:
+- Awarded Best Project of the Year 2025 for outstanding execution, quality, and
+  stakeholder satisfaction.
+- Delivered flagship release 2 months ahead of schedule, accelerating revenue
+  recognition and reducing project risk.
+- Led product delivery across 9 cross-functional teams, driving roadmap alignment,
+  dependency management, and unified execution at scale.
+- Drove 40% increase in platform adoption within 6 months of launch through targeted
+  feature improvements and onboarding optimization.
+
+Sr. Product Owner (cum Business Analyst) — CyberLogitec Vietnam
+May 2022 – Feb 2023
+Product: A logistics & shipping management platform serving global enterprise
+clients — streamlining transportation operations, supply chain visibility, and
+customer fulfillment.
+Domain: Logistics & Shipping
+
+Responsibilities:
+- Define and execute product vision, strategy, and roadmap aligned with business
+  objectives and customer value.
+- Elicit, analyze, and translate business requirements into prioritized features
+  and a well-structured product backlog.
+- Act as the key liaison between global stakeholders and engineering, ensuring
+  clarity, alignment, and seamless delivery.
+- Lead Agile ceremonies and cross-functional collaboration; leverage data insights
+  and market research to improve product performance and user experience.
+- Drive change management, UAT, and post-launch evaluation to ensure adoption and
+  continuous improvement.
+
+Achievements:
+- Selected as sole VN representative to co-facilitate system design workshops in
+  Singapore and Da Nang, partnering with global product managers to define the
+  end-to-end customer journey and shape the product roadmap.
+- Delivered first major release on schedule, meeting all acceptance criteria from
+  key international stakeholders and earning sign-off on the first review cycle.
+
+Product Owner (cum Business Analyst) — FINA Mortgage Advisory
+Mar 2020 – Apr 2022
+Product: Vietnam's #1 Digital Mortgage Broking Platform connecting homebuyers with
+40+ banks — streamlining the mortgage process through seamless client–banker
+communication for efficient loan approval and disbursement.
+Domain: Fintech / Digital Lending
+
+Responsibilities:
+- Define and execute product vision, strategy, and roadmap for fintech solutions,
+  ensuring alignment with business goals and market trends.
+- Manage the product backlog, prioritizing features based on customer needs,
+  compliance, and technical feasibility.
+- Collaborate with cross-functional teams (Engineering, UX/UI, Compliance, Risk,
+  Operations) to deliver scalable financial products while ensuring regulatory
+  compliance.
+- Drive Agile best practices across sprint planning and product development
+  cycles, while staying current on fintech trends and emerging technologies
+  (blockchain, open banking).
+
+Achievements:
+- Won TOP 2 at Techfest Vietnam 2022 for fintech product innovation.
+- Launched MVP mobile app in 2 months, attracting 5,000+ users within 6 months.
+
+EDUCATION
+Ton Duc Thang University — Mar 2020
+Bachelor's Degree in Computer Science (Software Engineering)
+
+CERTIFICATIONS
+- Professional Scrum Product Owner (PSPO I) — Scrum.org, 2025
+- Professional Scrum Product Owner II (PSPO II) — Scrum.org, 2025
+- Agile Scrum Mastery — Udemy, 2025
+
+SKILLS
+- Product Strategy & Roadmapping: Define vision, goals, KPIs; prioritize roadmap
+  by impact and business value.
+- Execution & Delivery: Lead Agile sprints, backlog grooming, and release
+  planning; align cross-functional teams and drive decisions.
+- Customer Insight & Data-Driven Decisions: Collect feedback, analyze needs; use
+  metrics, experiments, and analytics to guide prioritization.
+- Tools: Jira, Confluence, Figma, Miro, Notion, Google Analytics, SQL, Postman.
+
+LANGUAGES
+English — Fluent
+Vietnamese — Native
